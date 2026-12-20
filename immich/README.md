@@ -25,7 +25,7 @@ Optionally, if you plan to use the upload scripts, you must also provide:
 Create the host directories before first start:
 
 ```bash
-mkdir -p $DATA_DIR/immich/{library,postgres,model-cache}
+mkdir -p $DATA_DIR/immich/{library,postgres,model-cache,cache}
 ```
 
 Then start the stack:
